@@ -1,0 +1,18 @@
+{
+  "name": "openmarket-relay-dm180test1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "^4.177.0"
+  },
+  "cloudflare": {
+    "bindings": {
+      "OM_CODE": {
+        "description": "开通码，自己想一个，至少 12 个字。在软件的“设置 → 同步”里要填同一个。A passcode you make up; enter the same one in OpenMarket."
+      }
+    }
+  }
+}
